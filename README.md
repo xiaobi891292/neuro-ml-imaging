@@ -1,6 +1,6 @@
 # Manuscript public code
 
-This repository provides cleaned analysis code for the manuscript:
+This repository provides  analysis code for the manuscript:
 
 **Discrimination of Generalized Anxiety and Major Depressive Disorders by Machine Learning of Resting-State Functional MRI**
 
@@ -34,8 +34,7 @@ FD
 Optional columns:
 
 ```text
-BMI
-drug / Medication_Load / medication_load / Medication / fluoxetine_equivalent
+BMI/drug / Medication_Load / medication_load / Medication / fluoxetine_equivalent
 ```
 
 Group coding:
